@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verify Certificate</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <aside class="sidebar">
+    <h2>Certificate Platform</h2>
+    <nav>
+      <a href="dashboard.html">🏠 Dashboard</a>
+      <a href="issue.html">📄 Issue Certificate</a>
+      <a href="verify.html" class="active">✔️ Verify Certificate</a>
+      <a href="admin.html">🛠️ Admin Panel</a>
+      <a href="web3.html">💼 Connect Wallet</a>
+    </nav>
+  </aside>
+  <main class="main-content">
+    <header>
+      <h1>Verify Certificate</h1>
+      <p>Check the authenticity of any certificate using its unique ID.</p>
+    </header>
+    <section class="cards">
+      <div class="card">
+        <h3>Verify Certificate</h3>
+        <form id="verifyForm">
+          <label for="certificateId">Certificate ID:</label>
+          <input type="text" id="certificateId" required>
+          <button type="submit">Verify</button>
+        </form>
+        <p id="verificationResult" style="margin-top:1rem;"></p>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

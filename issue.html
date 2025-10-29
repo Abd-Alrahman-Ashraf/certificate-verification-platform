@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Issue Certificate</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <aside class="sidebar">
+    <h2>Certificate Platform</h2>
+    <nav>
+      <a href="dashboard.html">🏠 Dashboard</a>
+      <a href="issue.html" class="active">📄 Issue Certificate</a>
+      <a href="verify.html">✔️ Verify Certificate</a>
+      <a href="admin.html">🛠️ Admin Panel</a>
+      <a href="web3.html">💼 Connect Wallet</a>
+    </nav>
+  </aside>
+  <main class="main-content">
+    <header>
+      <h1>Issue Certificate</h1>
+      <p>Upload and issue new certificates securely.</p>
+    </header>
+    <section class="cards">
+      <div class="card">
+        <h3>Upload Certificate</h3>
+        <form id="issueForm">
+          <label for="studentName">Student Name:</label>
+          <input type="text" id="studentName" required>
+          <label for="certificateTitle">Certificate Title:</label>
+          <input type="text" id="certificateTitle" required>
+          <label for="certificateFile">Upload Certificate (PDF):</label>
+          <input type="file" id="certificateFile" accept=".pdf" required>
+          <button type="submit">Upload & Issue</button>
+        </form>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Certificate Platform</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <aside class="sidebar">
+    <h2>Certificate Platform</h2>
+    <nav>
+      <a href="dashboard.html" class="active">🏠 Dashboard</a>
+      <a href="issue.html">📄 Issue Certificate</a>
+      <a href="verify.html">✔️ Verify Certificate</a>
+      <a href="admin.html">🛠️ Admin Panel</a>
+      <a href="web3.html">💼 Connect Wallet</a>
+    </nav>
+  </aside>
+  <main class="main-content">
+    <header>
+      <h1>Dashboard</h1>
+      <p>Overview of issued certificates and wallet status</p>
+    </header>
+    <section class="cards">
+      <div class="card"><h3>Total Certificates</h3><p id="totalCerts">0</p></div>
+      <div class="card"><h3>Pending Verifications</h3><p id="pendingCerts">0</p></div>
+      <div class="card"><h3>Connected Wallet</h3><p id="walletStatus">Not Connected</p></div>
+    </section>
+  </main>
+</div>
+<script src="js/script.js"></script>
+<script>
+document.getElementById('totalCerts').innerText = certificates.length;
+document.getElementById('pendingCerts').innerText = certificates.length; 
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connect Wallet</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <aside class="sidebar">
+    <h2>Certificate Platform</h2>
+    <nav>
+      <a href="dashboard.html">🏠 Dashboard</a>
+      <a href="issue.html">📄 Issue Certificate</a>
+      <a href="verify.html">✔️ Verify Certificate</a>
+      <a href="admin.html">🛠️ Admin Panel</a>
+      <a href="web3.html" class="active">💼 Connect Wallet</a>
+    </nav>
+  </aside>
+  <main class="main-content">
+    <header>
+      <h1>Connect Blockchain Wallet</h1>
+      <p>Connect your MetaMask or other Web3 wallet to interact with the blockchain.</p>
+    </header>
+    <section class="cards">
+      <div class="card">
+        <h3>Wallet Connection</h3>
+        <p style="margin-bottom:1rem;">Connect your wallet to start issuing or verifying certificates securely.</p>
+        <button id="connectWallet">Connect Wallet</button>
+        <p id="walletAddress" style="margin-top:1rem;"></p>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

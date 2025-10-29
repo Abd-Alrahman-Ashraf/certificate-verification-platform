@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Certificate Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Certificate Platform</h2>
+            <nav>
+                <a href="dashboard.html">🏠 Dashboard</a>
+                <a href="issue.html">📄 Issue Certificate</a>
+                <a href="verify.html">✔️ Verify Certificate</a>
+                <a href="admin.html">🛠️ Admin Panel</a>
+                <a href="web3.html">💼 Connect Wallet</a>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header>
+                <h1>Register</h1>
+                <p>Create a new account to use the platform.</p>
+            </header>
+            <section class="cards">
+                <div class="card">
+                    <form id="registerForm">
+                        <label for="newUsername">Username:</label>
+                        <input type="text" id="newUsername" required>
+                        <label for="newPassword">Password:</label>
+                        <input type="password" id="newPassword" required>
+                        <button type="submit">Register</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', e => {
+            e.preventDefault();
+            alert('Registration successful! (Demo only)');
+            window.location.href = 'login.html';
+        });
+    </script>
+</body>
+
+</html>
